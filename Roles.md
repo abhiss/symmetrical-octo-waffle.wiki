@@ -1,4 +1,5 @@
 # Roles (tentative)
+ - Producer - Abhi
  - Networking (Multiplayer) - Abhi
  - Progression and Balance - Edward / Yudi
  - Map design / procedural map generation - Jared
